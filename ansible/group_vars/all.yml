@@ -1,0 +1,2 @@
+---
+student_id_last4: "{{ lookup('env', 'STUDENT_ID_LAST4') }}"
