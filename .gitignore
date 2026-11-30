@@ -1,0 +1,12 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
